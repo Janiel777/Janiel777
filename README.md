@@ -1,11 +1,4 @@
-![This is me](https://www.foxigen.com/wp-content/uploads/2019/06/software-development-banner.jpg) 
-```javascript
-const KeepCoding = {
-     code: [
-        " Estudiante de Universidad de Puerto Rico-Recinto de Mayagüez (RUM)"
-      ]
+# Hi, I'm Janiel Joel Núñez Quintana
 
-   }, 
-   homePage: "https://www.foxigen.com/services/software-development/"
-};
-`````` 
+**Software Engineering Graduate**  
+University of Puerto Rico at Mayagüez
